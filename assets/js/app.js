@@ -26,7 +26,7 @@
   let phaseChecks = {}; // { "phase-1::0": true }
   let meta = {
     org: "Entreprise / Direction SI & IA",
-    auditor: "Youssef Rhanem — Lead GRC & AI Auditor",
+    auditor: "Y0C3F — Lead GRC & AI Auditor",
     scope: "Plateformes IA/LLM, Infrastructure Cloud, SMSI & Conformité Réglementaire",
     date: new Date().toISOString().slice(0, 10),
     summary:
