@@ -1,5 +1,7 @@
 # Yousecop-GRC-AI-Audit
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-06b6d4?style=flat-square)](https://y0c3f.github.io/Yousecop-GRC-AI-Audit/)
+
 > **Plateforme Exécutive de Gouvernance, Risque, Conformité (GRC) & Audit des Systèmes d'Intelligence Artificielle — 28 Référentiels, 161 Contrôles Auditables, Thème Cyber Cyan par défaut, Workflow Animé & Export PDF / Excel (.xlsx).**
 
 ![Executive Overview — Cyber Cyan](docs/screenshots/dashboard-cyber-cyan.png)
